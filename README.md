@@ -4,7 +4,7 @@ A Google Colab notebook that turns a topic into a vertical (1080×1920) short vi
 
 > Add a demo GIF or screenshots here, for example `docs/demo.gif`.
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/YOUR-REPO/blob/main/faceless_shorts.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/wilberzoza/faceless-shorts/blob/main/faceless_shorts.ipynb)
 
 ## What it does
 
